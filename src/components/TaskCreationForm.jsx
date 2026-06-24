@@ -104,7 +104,7 @@ export const TaskCreationForm = memo(function TaskCreationForm({ onTaskCreationS
                     setTaskTitleInputValue(e.target.value);
                     if (validationErrorMessage) setValidationErrorMessage('');
                   }}
-                  className={`block w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 border rounded-lg text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none focus:ring-2 focus:bg-white dark:focus:bg-slate-955 transition-all duration-200 ${
+                  className={`block w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 border rounded-lg text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none focus:ring-2 focus:bg-white dark:focus:bg-slate-950 transition-all duration-200 ${
                     validationErrorMessage 
                       ? 'border-rose-400 focus:ring-rose-500/20 focus:border-rose-500' 
                       : 'border-slate-200 dark:border-slate-800 focus:ring-brand-500/20 focus:border-brand-500 dark:focus:border-brand-500'
@@ -130,7 +130,7 @@ export const TaskCreationForm = memo(function TaskCreationForm({ onTaskCreationS
                     id="task-priority"
                     value={taskPrioritySelectedValue}
                     onChange={(e) => setTaskPrioritySelectedValue(e.target.value)}
-                    className="block w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-955 border border-slate-200/80 dark:border-slate-800/80 rounded-lg text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-500 dark:focus:border-brand-500 focus:bg-white dark:focus:bg-slate-955 transition-all duration-200 appearance-none cursor-pointer font-medium"
+                    className="block w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800/80 rounded-lg text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-500 dark:focus:border-brand-500 focus:bg-white dark:focus:bg-slate-950 transition-all duration-200 appearance-none cursor-pointer font-medium"
                   >
                     <option value="low" className="dark:bg-slate-900">🟢 Low Priority</option>
                     <option value="medium" className="dark:bg-slate-900">🟡 Medium Priority</option>
