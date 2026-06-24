@@ -5,6 +5,14 @@
 
 The application leverages `@dnd-kit` for physics-based drag-and-drop workflow adjustments (supporting touch, pointer, and keyboard controls) and preserves board states across browser refreshes via a custom storage hook.
 
+---
+## Live Demo
+
+**Live Website:** [https://kanban-task-management-kappa-orcin.vercel.app]
+
+**GitHub Repository:** [https://github.com/mudit2838/kanban-task-management.git]
+
+---
 ## Features
 
 * **Drag-and-Drop Workflow Layouts**: Smooth column-to-column or intra-column sorting using `@dnd-kit` mechanics, complete with animated `DragOverlay` previews and touch/keyboard accessibility sensors.
